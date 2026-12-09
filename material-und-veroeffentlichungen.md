@@ -12,14 +12,5 @@ Unsere Veröffentlichungen bündeln wir in der Zenodo-Community **Sammlungen als
 
 ## Neue Veröffentlichungen
 
-<div class="pub-card">
-  <div class="pub-meta">Gnyp, Anna · 2026</div>
-  <div class="pub-title">AG Sammlungen als Daten. Sammlungsdaten für die datengetriebene Geistes- und Kulturwissenschaften</div>
-  <a href="https://doi.org/10.5281/zenodo.24785153" target="_blank" rel="noopener">DOI: 10.5281/zenodo.24785153</a>
-</div>
-
-<div class="pub-card">
-  <div class="pub-meta">Dinger, Patrick; Gerber, Anja; Gnyp, Anna; Hagel, Frank von; Hohmann, Georg; Krause, Celia; Wagner, Sarah; Winkler, Alexander · 2026</div>
-  <div class="pub-title">Sammlungsdaten als Forschungsdaten in den Digital Humanities</div>
-  <a href="https://doi.org/10.5281/zenodo.18702753" target="_blank" rel="noopener">DOI: 10.5281/zenodo.18702753</a>
-</div>
+- Gnyp, Anna (2026): *AG Sammlungen als Daten. Sammlungsdaten für die datengetriebene Geistes- und Kulturwissenschaften* – [DOI: 10.5281/zenodo.24785153](https://doi.org/10.5281/zenodo.24785153)
+- Dinger, Patrick; Gerber, Anja; Gnyp, Anna; Hagel, Frank von; Hohmann, Georg; Krause, Celia; Wagner, Sarah; Winkler, Alexander (2026): *Sammlungsdaten als Forschungsdaten in den Digital Humanities* – [DOI: 10.5281/zenodo.18702753](https://doi.org/10.5281/zenodo.18702753)

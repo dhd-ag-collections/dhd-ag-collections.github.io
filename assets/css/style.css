@@ -50,29 +50,18 @@ i.material-icons{
   margin-top: 10px;
 }
 
-/**** Publications ****/
-/* Visually set apart publication cards */
-.pub-card {
-  background-color: #f7f7f9;
-  border-left: 4px solid #157878;
-  border-radius: 4px;
-  padding: 14px 18px;
-  margin: 16px 0;
+/**** Main content button (visible on white background) ****/
+/* The Cayman .btn is styled for the dark header; on the white content
+   area it renders white-on-white, so give it a solid visible look. */
+.main-content .btn {
+  color: #ffffff;
+  background-color: #157878;
+  border-color: #157878;
 }
-.pub-meta {
-  color: #606c71;
-  font-size: 0.85em;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  margin-bottom: 4px;
-}
-.pub-title {
-  font-weight: 600;
-  font-size: 1.05em;
-  margin-bottom: 6px;
-}
-.pub-card a {
-  font-size: 0.9em;
+.main-content .btn:hover {
+  color: #ffffff;
+  background-color: #0f5f5f;
+  border-color: #0f5f5f;
 }
 
 /**** Members ****/
